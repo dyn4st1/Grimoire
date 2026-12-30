@@ -1,0 +1,42 @@
+{
+  "itemGroup.grimoire": "魔典计划",
+  "item.grimoire.ancient_grimoire": "古代魔典",
+  "tooltip.grimoire.ancient_grimoire.spell": "记载法术：断界",
+  "tooltip.grimoire.ancient_grimoire.controls": "长按右键吟唱，蓄力完成后松开释放",
+  "tooltip.grimoire.ancient_grimoire.angle_hint": "按 [%s] 切换切割角度",
+  "tooltip.grimoire.ancient_grimoire.lore": "一本刻有古老空间几何符文的厚重皮革魔典。",
+
+  "spell.grimoire.world_severance": "断界",
+
+  "key.categories.grimoire": "魔典计划 (Grimoire)",
+  "key.grimoire.cycle_angle": "切换切割角度",
+
+  "grimoire.angle.right_diagonal": "右斜切割 (-45°)",
+  "grimoire.angle.vertical": "垂直切割 (90°)",
+  "grimoire.angle.horizontal": "水平切割 (0°)",
+  "grimoire.angle.left_diagonal": "左斜切割 (+45°)",
+  "grimoire.actionbar.angle_changed": "切割平面：%s",
+  "grimoire.actionbar.cooldown": "断界冷却中：%s 秒",
+  "grimoire.actionbar.ready": "空间裂纹已就绪——松开右键释放",
+  "grimoire.actionbar.cancelled": "吟唱已中断",
+
+  "grimoire.incantation.line1": "Beyond the reach of mortal eyes,",
+  "grimoire.incantation.line2": "Where silent silver heavens lie,",
+  "grimoire.incantation.line3": "Let every bond of distance cease,",
+  "grimoire.incantation.line4": "And cleave the world in perfect peace.",
+
+  "death.attack.grimoire.world_severance": "%1$s 被从世界之中斩断",
+  "death.attack.grimoire.world_severance.player": "%1$s 被 %2$s 以断界斩断",
+  "death.attack.grimoire.world_severance.item": "%1$s 被 %2$s 使用 %3$s 斩断于空间裂隙中",
+
+  "subtitles.grimoire.book_open": "古代魔典展开",
+  "subtitles.grimoire.page_turn": "羊皮纸翻动",
+  "subtitles.grimoire.incantation": "古老咒语低鸣",
+  "subtitles.grimoire.spatial_hum": "空间产生异常共振",
+  "subtitles.grimoire.heartbeat": "低沉的空间心跳",
+  "subtitles.grimoire.tension_rise": "空间张力急剧攀升",
+  "subtitles.grimoire.dimensional_cut": "空间被利落切断",
+  "subtitles.grimoire.spatial_rupture": "空间裂隙轰然破裂",
+  "subtitles.grimoire.distant_collapse": "远处传来山体崩裂声",
+  "subtitles.grimoire.book_close": "古代魔典合上"
+}

@@ -1,0 +1,13 @@
+{
+  "type": "grimoire:permafrost_wastes",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "biome": "minecraft:frozen_peaks",
+      "lakes": false,
+      "features": false,
+      "layers": [],
+      "structure_overrides": []
+    }
+  }
+}

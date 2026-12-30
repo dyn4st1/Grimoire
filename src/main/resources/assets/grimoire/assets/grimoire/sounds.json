@@ -1,0 +1,62 @@
+{
+  "book_open": {
+    "subtitle": "subtitles.grimoire.book_open",
+    "sounds": [
+      { "name": "grimoire:book_open", "stream": false }
+    ]
+  },
+  "page_turn": {
+    "subtitle": "subtitles.grimoire.page_turn",
+    "sounds": [
+      { "name": "grimoire:page_turn", "stream": false }
+    ]
+  },
+  "incantation": {
+    "subtitle": "subtitles.grimoire.incantation",
+    "sounds": [
+      { "name": "grimoire:incantation", "stream": false }
+    ]
+  },
+  "spatial_hum": {
+    "subtitle": "subtitles.grimoire.spatial_hum",
+    "sounds": [
+      { "name": "grimoire:spatial_hum", "stream": false }
+    ]
+  },
+  "heartbeat": {
+    "subtitle": "subtitles.grimoire.heartbeat",
+    "sounds": [
+      { "name": "grimoire:heartbeat", "stream": false }
+    ]
+  },
+  "tension_rise": {
+    "subtitle": "subtitles.grimoire.tension_rise",
+    "sounds": [
+      { "name": "grimoire:tension_rise", "stream": false }
+    ]
+  },
+  "dimensional_cut": {
+    "subtitle": "subtitles.grimoire.dimensional_cut",
+    "sounds": [
+      { "name": "grimoire:dimensional_cut", "stream": false }
+    ]
+  },
+  "spatial_rupture": {
+    "subtitle": "subtitles.grimoire.spatial_rupture",
+    "sounds": [
+      { "name": "grimoire:spatial_rupture", "stream": false }
+    ]
+  },
+  "distant_collapse": {
+    "subtitle": "subtitles.grimoire.distant_collapse",
+    "sounds": [
+      { "name": "grimoire:distant_collapse", "stream": false }
+    ]
+  },
+  "book_close": {
+    "subtitle": "subtitles.grimoire.book_close",
+    "sounds": [
+      { "name": "grimoire:book_close", "stream": false }
+    ]
+  }
+}

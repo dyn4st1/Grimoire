@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    " V ",
+    " C "
+  ],
+  "key": {
+    "G": { "item": "grimoire:gravity_crystal" },
+    "V": { "item": "grimoire:vein_core" },
+    "C": { "item": "grimoire:fallen_realm_crystal" }
+  },
+  "result": {
+    "item": "grimoire:resonant_spellblade"
+  }
+}

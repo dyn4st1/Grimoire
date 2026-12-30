@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "F F",
+    "VCV"
+  ],
+  "key": {
+    "V": { "item": "grimoire:vital_branch" },
+    "F": { "item": "grimoire:spirit_fiber" },
+    "C": { "item": "grimoire:life_core" }
+  },
+  "result": {
+    "item": "grimoire:vital_boots"
+  }
+}

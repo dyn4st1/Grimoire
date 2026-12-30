@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "SCS",
+    "T T"
+  ],
+  "key": {
+    "S": { "item": "grimoire:spatial_fragment" },
+    "T": { "item": "grimoire:thunder_crystal_shard" },
+    "C": { "item": "grimoire:void_core" }
+  },
+  "result": {
+    "item": "grimoire:rift_cloak"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    "TCT"
+  ],
+  "key": {
+    "T": { "item": "grimoire:thunder_crystal_shard" },
+    "S": { "item": "grimoire:spatial_fragment" },
+    "C": { "item": "grimoire:void_core" }
+  },
+  "result": {
+    "item": "grimoire:thunderstride_boots"
+  }
+}

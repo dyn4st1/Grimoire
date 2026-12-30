@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "grimoire:block/abyssal_crystal_ore"
+  }
+}

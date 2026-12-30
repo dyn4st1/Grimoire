@@ -1,0 +1,182 @@
+{
+  "book_open": {
+    "subtitle": "subtitles.grimoire.book_open",
+    "sounds": [
+      { "name": "grimoire:book_open", "stream": false }
+    ]
+  },
+  "page_turn": {
+    "subtitle": "subtitles.grimoire.page_turn",
+    "sounds": [
+      { "name": "grimoire:page_turn", "stream": false }
+    ]
+  },
+  "incantation": {
+    "subtitle": "subtitles.grimoire.incantation",
+    "sounds": [
+      { "name": "grimoire:incantation", "stream": false }
+    ]
+  },
+  "spatial_hum": {
+    "subtitle": "subtitles.grimoire.spatial_hum",
+    "sounds": [
+      { "name": "grimoire:spatial_hum", "stream": false }
+    ]
+  },
+  "heartbeat": {
+    "subtitle": "subtitles.grimoire.heartbeat",
+    "sounds": [
+      { "name": "grimoire:heartbeat", "stream": false }
+    ]
+  },
+  "tension_rise": {
+    "subtitle": "subtitles.grimoire.tension_rise",
+    "sounds": [
+      { "name": "grimoire:tension_rise", "stream": false }
+    ]
+  },
+  "dimensional_cut": {
+    "subtitle": "subtitles.grimoire.dimensional_cut",
+    "sounds": [
+      { "name": "grimoire:dimensional_cut", "stream": false }
+    ]
+  },
+  "spatial_rupture": {
+    "subtitle": "subtitles.grimoire.spatial_rupture",
+    "sounds": [
+      { "name": "grimoire:spatial_rupture", "stream": false }
+    ]
+  },
+  "distant_collapse": {
+    "subtitle": "subtitles.grimoire.distant_collapse",
+    "sounds": [
+      { "name": "grimoire:distant_collapse", "stream": false }
+    ]
+  },
+  "book_close": {
+    "subtitle": "subtitles.grimoire.book_close",
+    "sounds": [
+      { "name": "grimoire:book_close", "stream": false }
+    ]
+  },
+  "wind_gust": {
+    "subtitle": "subtitles.grimoire.wind_gust",
+    "sounds": [
+      { "name": "grimoire:wind_gust", "stream": false }
+    ]
+  },
+  "rift_charge": {
+    "subtitle": "subtitles.grimoire.rift_charge",
+    "sounds": [
+      { "name": "grimoire:rift_charge", "stream": false }
+    ]
+  },
+  "rift_slash": {
+    "subtitle": "subtitles.grimoire.rift_slash",
+    "sounds": [
+      { "name": "grimoire:rift_slash", "stream": false }
+    ]
+  },
+  "promotion_chime": {
+    "subtitle": "subtitles.grimoire.promotion_chime",
+    "sounds": [
+      { "name": "grimoire:promotion_chime", "stream": false }
+    ]
+  },
+  "flash_step": {
+    "subtitle": "subtitles.grimoire.flash_step",
+    "sounds": [
+      { "name": "grimoire:flash_step", "stream": false }
+    ]
+  },
+  "vital_breath": {
+    "subtitle": "subtitles.grimoire.vital_breath",
+    "sounds": [
+      { "name": "grimoire:vital_breath", "stream": false }
+    ]
+  },
+  "stone_aegis": {
+    "subtitle": "subtitles.grimoire.stone_aegis",
+    "sounds": [
+      { "name": "grimoire:stone_aegis", "stream": false }
+    ]
+  },
+  "frost_ring": {
+    "subtitle": "subtitles.grimoire.frost_ring",
+    "sounds": [
+      { "name": "grimoire:frost_ring", "stream": false }
+    ]
+  },
+  "ember_sigil": {
+    "subtitle": "subtitles.grimoire.ember_sigil",
+    "sounds": [
+      { "name": "grimoire:ember_sigil", "stream": false }
+    ]
+  },
+  "thunder_lance": {
+    "subtitle": "subtitles.grimoire.thunder_lance",
+    "sounds": [
+      { "name": "grimoire:thunder_lance", "stream": false }
+    ]
+  },
+  "boss_warning": {
+    "subtitle": "subtitles.grimoire.boss_warning",
+    "sounds": [
+      { "name": "grimoire:boss_warning", "stream": false }
+    ]
+  },
+  "voice_rift_slash": {
+    "subtitle": "subtitles.grimoire.voice_chant",
+    "sounds": [
+      { "name": "grimoire:voice_rift_slash", "stream": false }
+    ]
+  },
+  "voice_vital_breath": {
+    "subtitle": "subtitles.grimoire.voice_chant",
+    "sounds": [
+      { "name": "grimoire:voice_vital_breath", "stream": false }
+    ]
+  },
+  "voice_frost_ring": {
+    "subtitle": "subtitles.grimoire.voice_chant",
+    "sounds": [
+      { "name": "grimoire:voice_frost_ring", "stream": false }
+    ]
+  },
+  "voice_ember_sigil": {
+    "subtitle": "subtitles.grimoire.voice_chant",
+    "sounds": [
+      { "name": "grimoire:voice_ember_sigil", "stream": false }
+    ]
+  },
+  "voice_thunder_lance": {
+    "subtitle": "subtitles.grimoire.voice_chant",
+    "sounds": [
+      { "name": "grimoire:voice_thunder_lance", "stream": false }
+    ]
+  },
+  "voice_rift_fault": {
+    "subtitle": "subtitles.grimoire.voice_chant",
+    "sounds": [
+      { "name": "grimoire:voice_rift_fault", "stream": false }
+    ]
+  },
+  "voice_gravity_anchor": {
+    "subtitle": "subtitles.grimoire.voice_chant",
+    "sounds": [
+      { "name": "grimoire:voice_gravity_anchor", "stream": false }
+    ]
+  },
+  "voice_crystal_bastion": {
+    "subtitle": "subtitles.grimoire.voice_chant",
+    "sounds": [
+      { "name": "grimoire:voice_crystal_bastion", "stream": false }
+    ]
+  },
+  "voice_world_severance": {
+    "subtitle": "subtitles.grimoire.voice_chant",
+    "sounds": [
+      { "name": "grimoire:voice_world_severance", "stream": false }
+    ]
+  }
+}

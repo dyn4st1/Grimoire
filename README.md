@@ -41,7 +41,7 @@ An original dark-fantasy Minecraft mod about magic, hunter progression, and the 
 | 物品与装备 | 部分制作简陋，计划重做贴图、模型、动画和魔法被动表现。 |
 | 吟唱配音 | 目前为真人日语词汇录音的拼接短咒，发音可辨但不够连贯、缺乏表演与声线起伏；未来替换为完整原创台词录音。可在配置中关闭独立吟唱语音。 |
 
-除品质问题之外，地图重建、怪物波次恢复、部分装备压制、加载卡顿等边界情况仍需修复和测试。建议使用新测试存档或备份已有存档。
+除品质问题之外，地图重建、怪物波次恢复、部分装备压制、加载卡顿等边界情况仍需修复和测试。见 [KNOWN_ISSUES.md](KNOWN_ISSUES.md)。建议使用新测试存档或备份已有存档。
 
 ### 下一阶段
 
@@ -74,7 +74,7 @@ We aim to give each spell its own cast sequence, visual identity and meaningful 
 | Items & equipment | Assets and passive effects are early iterations, not finished visual designs. |
 | Chant voice | Temporary edited human vocabulary recordings do not have continuous performed dialogue, natural pacing or emotional delivery; original full-line voice acting is planned. The voice option is optional. |
 
-Known functional edge cases remain, including arena recovery, wave completion, equipment suppression and first-entry performance. Use a new test world or back up your saves.
+Known functional edge cases remain, including arena recovery, wave completion, equipment suppression and first-entry performance. See [KNOWN_ISSUES.md](KNOWN_ISSUES.md). Use a new test world or back up your saves.
 
 ### Next steps
 
@@ -83,7 +83,7 @@ Prioritize quality over content volume: polish representative spells and creatur
 ## 安装 / Installation
 
 1. 安装 / Install Minecraft Java Edition **1.20.1** with **Forge 47.4.32**.
-2. Release artifacts will be available from Releases. Download the mod JAR once it is published and place it in the instance's mods directory.
+2. 从 Releases 获取 / Download `grimoire-0.5.0.jar` from the Releases section and place it in the instance's `mods/` directory.
 3. 备份存档或使用新测试世界 / Back up existing saves or use a new test world. No mandatory third-party mod dependencies are intended.
 
 光影、多人模式及其他大型模组的兼容性尚未全面验证。Shader, multiplayer and modpack compatibility are not guaranteed.
@@ -100,6 +100,10 @@ Prioritize quality over content volume: polish representative spells and creatur
 | V | 切换空间斩方向 / Cycle spatial slash angle |
 | H | 显示魔法 HUD / Peek HUD |
 
+## Build from source / 从源码构建
+
+Requires JDK 17. On Windows: `.\gradlew.bat build`. On Linux/macOS: `./gradlew build`. The generated JAR is in `build/libs/`.
+
 ## Feedback / 反馈
 
 欢迎在 GitHub Issues 分享 Bug、录屏和真实体验。尤其希望听到关于战斗质感、怪物设计、地下城探索、配音、装备吸引力与晋升节奏的意见。报告问题时可附 Minecraft/Forge 版本、复现步骤及必要日志；请先移除日志中的个人信息。
@@ -108,6 +112,8 @@ Please use GitHub Issues for bugs, recordings and constructive playtest feedback
 
 ## License / 授权
 
-Project code and original assets: MIT. Selected human-recorded Japanese voice assets and adaptations: **CC BY-SA 4.0**, attributed to Tofugu and WaniKani. No third-party mods, Minecraft files or launcher files are included in the prepared project source archive.
+Project code and original assets: [MIT](LICENSE). Selected human-recorded Japanese voice assets and adaptations: **CC BY-SA 4.0**, attributed to Tofugu and WaniKani. See [THIRD_PARTY_LICENSES.md](THIRD_PARTY_LICENSES.md) and the bundled license. Third-party mods, Minecraft files and launcher files are not included.
 
 项目代码及原创素材采用 MIT；选用的真人日语录音及改编文件采用 CC BY-SA 4.0，署名 Tofugu 与 WaniKani。项目不包含其他模组、Minecraft 安装文件或启动器。
+
+More: [Release notes](RELEASE_NOTES.md) · [Changelog](CHANGELOG.md) · [Known issues](KNOWN_ISSUES.md) · [Testing](TESTING.md)

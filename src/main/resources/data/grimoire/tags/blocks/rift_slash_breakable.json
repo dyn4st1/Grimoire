@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:leaves",
+    "#minecraft:flowers",
+    "#minecraft:saplings",
+    "minecraft:cobweb",
+    "minecraft:vine",
+    "minecraft:glow_lichen",
+    "minecraft:grass",
+    "minecraft:tall_grass",
+    "minecraft:fern",
+    "minecraft:large_fern",
+    "minecraft:dead_bush",
+    "minecraft:hanging_roots",
+    "minecraft:moss_carpet"
+  ]
+}

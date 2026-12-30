@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ECE",
+    "M M"
+  ],
+  "key": {
+    "M": { "item": "grimoire:molten_ash_sand" },
+    "E": { "item": "grimoire:ember_crystal" },
+    "C": { "item": "grimoire:blazing_core" }
+  },
+  "result": {
+    "item": "grimoire:ember_crown"
+  }
+}

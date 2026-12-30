@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "grimoire:world_severance",
+    "grimoire:world_severance_piercing",
+    "grimoire:world_severance_execution",
+    "grimoire:wind_gust",
+    "grimoire:rift_slash",
+    "grimoire:frost_ring",
+    "grimoire:ember_sigil",
+    "grimoire:thunder_lance"
+  ]
+}

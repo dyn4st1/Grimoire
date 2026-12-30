@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G G",
+    "VSV",
+    "EAE"
+  ],
+  "key": {
+    "V": { "item": "grimoire:vein_core" },
+    "G": { "item": "grimoire:gravity_crystal" },
+    "S": { "item": "grimoire:stoneheart_armor" },
+    "E": { "item": "grimoire:earth_core" },
+    "A": { "item": "grimoire:enchanted_rock_crystal" }
+  },
+  "result": {
+    "item": "grimoire:heavy_crystal_chestplate"
+  }
+}

@@ -1,0 +1,39 @@
+# Build & Gradle outputs
+build/
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Minecraft runtime, saves, logs, personal configs, and launcher artifacts
+run/
+logs/
+crash-reports/
+saves/
+/config/
+backups/
+options.txt
+optionsof.txt
+servers.dat
+usercache.json
+usernamecache.json
+launcher_accounts.json
+launcher_profiles.json
+*.log
+*.log.gz
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE & OS metadata
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+*.iml
+*.ipr
+*.iws
+out/
+bin/
+.DS_Store
+Thumbs.db
+desktop.ini

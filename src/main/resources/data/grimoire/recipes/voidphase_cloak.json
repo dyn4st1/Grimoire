@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GVG",
+    "SRS",
+    "C C"
+  ],
+  "key": {
+    "G": { "item": "grimoire:gravity_crystal" },
+    "V": { "item": "grimoire:vein_core" },
+    "S": { "item": "grimoire:spatial_fragment" },
+    "R": { "item": "grimoire:rift_cloak" },
+    "C": { "item": "grimoire:void_core" }
+  },
+  "result": {
+    "item": "grimoire:voidphase_cloak"
+  }
+}
